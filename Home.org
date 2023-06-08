@@ -19,5 +19,4 @@ Izmena sopstvenih komentara i objava
 Administrator ima mogućnost izvršavanja svih definisanih usecase-eva u okviru projekta(CRUD operacije nad entitetima).
 
 **  Dizajn Baze podataka
-
-![database](https://github.com/xenxen00/BlogApi/assets/61660298/2c4bd155-db8c-4ba6-9ce7-799a121dbe0b)
+[[https://github.com/xenxen00/BlogApi/assets/61660298/2c4bd155-db8c-4ba6-9ce7-799a121dbe0b][database-diagram]]
