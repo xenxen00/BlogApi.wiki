@@ -1,7 +1,7 @@
 * Blog Api Project
 
 ** Kratak opis projekta
-U okviru projekta odrađena je Web Api aplikacija na temu bloga u skladu sa principima Onion(Clean) arhitekture. Previđeno je da jedino ulogovani korisnici mogu da vide Blog objave, kao i da reaguju, komentarišu ali i da kreiraju svoje Blog objave i čuvaju u vidu liste za čitanje. Administratori imaju mogućnost pregleda/izmene/deaktivacije koncepata aplikacije koji će u daljem sadržaju biti opisani. 
+U okviru projekta odrađena je Web Api aplikacija na temu bloga u skladu sa principima Onion(Clean) arhitekture. Previđeno je da jedino ulogovani korisnici mogu da vide Blog objave, kao i da reaguju, komentarišu ali i da kreiraju svoje Blog objave i čuvaju u vidu liste za čitanje. Administratori imaju mogućnost pregleda/izmene/deaktivacije koncepata aplikacije. 
 
 ** Funkcionalnosti
 Projekat ima dva nivoa autorizacije - na osnovu JWT tokena i na osnovu Permisija dodeljenim Ulozi koju korisnik ima. JWT token nije neophodno proslediti jedino u okviru request-ova za registraciju i logovanje. 
